@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { createClient } from "@supabase/supabase-js";
-import ResourceFilters from "./ResourceFilters";
+import ResourceFilters from "./resourcefilters";
 
 export const dynamic = "force-dynamic";
 
